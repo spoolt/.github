@@ -1,8 +1,16 @@
 # Spoolt
 
-**A month of short-form, this afternoon.**
+**Schedule your TikTok videos. Review what your assistant sends.**
 
-Paste your website and Spoolt learns your brand, then generates a month of short-form video by remixing proven viral formats. Triage them in Blitz, schedule straight to TikTok — Reels and Shorts coming soon.
+Upload a video, write a caption and pick a time. Spoolt publishes it to TikTok on your schedule. You can plan the week on the web and review posts from your iPhone.
 
-- 🌐 Website: [spoolt.com](https://spoolt.com)
-- 🚀 App: [app.spoolt.com](https://app.spoolt.com)
+## Working with an AI assistant
+
+Connect your assistant through [MCP](https://spoolt.com/features/agents). It can suggest a video, caption and posting time. Each suggestion waits for [your approval](https://spoolt.com/features/approvals). You choose who can watch, review the TikTok settings and decide whether to queue the post or keep the video as a draft.
+
+## Plan and track
+
+- [Calendar](https://spoolt.com/features/calendar) · Set weekly posting times or pick a specific date for a video.
+- [Analytics](https://spoolt.com/features/analytics) · See views, likes, comments and shares for videos published through Spoolt.
+
+[Visit Spoolt](https://spoolt.com) · [Open the app](https://app.spoolt.com) · [Read the guides](https://spoolt.com/ideas)
